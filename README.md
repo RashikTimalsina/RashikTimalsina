@@ -1,7 +1,7 @@
 <h2 align="center">Hey there! 👋 I'm Rashik Timalsina</h2>
 
 <p align="center">
-  <b>Full Stack Java Developer</b> &nbsp;·&nbsp; 📍 Kathmandu, Nepal
+  <b>Full Stack Java Developer</b> 📍 Kathmandu, Nepal
 </p>
 
 <p align="center">
