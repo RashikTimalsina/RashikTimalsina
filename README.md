@@ -26,7 +26,7 @@ public class RashikTimalsina {
     String location     = "Kathmandu, Nepal";
     String education    = "BCA, Divya Gyan College (Tribhuvan University)";
 
-    String[] backend    = { "Java 21", "Spring Boot", "Spring Security", "JWT", "Spring Data JPA" };
+    String[] backend    = { "Java", "Spring Boot", "Spring Security", "JWT", "Spring Data JPA" };
     String[] databases  = { "PostgreSQL", "MySQL" };
     String[] frontend   = { "React", "TypeScript", "Tailwind CSS" };
     String[] tools      = { "Docker", "Maven", "Git", "Postman", "IntelliJ IDEA" };
