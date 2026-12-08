@@ -27,9 +27,9 @@ public class RashikTimalsina {
     String education    = "BCA, Divya Gyan College (Tribhuvan University)";
 
     String[] backend    = { "Java", "Spring Boot", "Spring Security", "JWT", "Spring Data JPA" };
-    String[] databases  = { "PostgreSQL", "MySQL" };
-    String[] frontend   = { "React", "TypeScript", "Tailwind CSS" };
-    String[] tools      = { "Docker", "Maven", "Git", "Postman", "IntelliJ IDEA" };
+    String[] databases  = { "PostgreSQL", "MySQL", "MongoDB" };
+    String[] frontend   = { "React", "Javascript", "TypeScript", "Tailwind CSS" };
+    String[] tools      = { "Docker", "Maven", "Git", "Postman", "VS Code", "IntelliJ IDEA" };
 
     String currentFocus = "Testing, transaction management and clean architecture";
     String learningNext = "Microservices with Spring Cloud, AWS";
