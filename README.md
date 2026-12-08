@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://rashiktimalsina.com.np/"><img src="https://img.shields.io/badge/rashiktimalsina.com.np-1f6feb?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://rashiktimalsina.com.np/"><img src="https://img.shields.io/badge/Portfolio-rashiktimalsina.com.np-1f6feb?style=flat-square&labelColor=ffffff" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/rashik-timalsina-2757482a5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rashik-timalsina-2757482a5/"><img src="https://img.shields.io/badge/LinkedIn-Rashik%20Timalsina-1f6feb?style=flat-square&labelColor=ffffff&logoColor=1f6feb" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:rashiktimalsina505@gmail.com"><img src="https://img.shields.io/badge/rashiktimalsina505@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:rashiktimalsina505@gmail.com"><img src="https://img.shields.io/badge/Email-rashiktimalsina505%40gmail.com-1f6feb?style=flat-square&labelColor=ffffff" alt="Email" /></a>
 </p>
 
 <p align="center">
