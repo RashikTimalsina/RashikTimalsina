@@ -4,11 +4,6 @@
   <b>Full Stack Java Developer</b> &nbsp;·&nbsp; 📍 Kathmandu, Nepal
 </p>
 
-<!-- <p align="center">
-  <code>Java</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>React</code> &nbsp; <code>TypeScript</code>
-</p> -->
-
-
 <p align="center">
   <a href="https://rashiktimalsina.com.np/"><img src="https://img.shields.io/badge/rashiktimalsina.com.np-1f6feb?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   &nbsp;
