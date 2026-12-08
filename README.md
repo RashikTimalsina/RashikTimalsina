@@ -49,7 +49,7 @@ public class RashikTimalsina {
     <td align="center"><b>DevOps & Tools</b><br/><br/><img src="https://skillicons.dev/icons?i=docker,git,github,vscode,idea,vercel&theme=dark" /></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><b>Currently Learning</b><br/><br/><img src="https://skillicons.dev/icons?i=spring,aws&theme=dark" /><br/><sub>Spring Cloud microservices &nbsp;·&nbsp; AWS</sub></td>
+    <td align="center" colspan="2"><b>Currently Learning</b><br/><br/><img src="https://skillicons.dev/icons?i=spring,aws&theme=dark" /><br/></td>
   </tr>
 </table>
  
