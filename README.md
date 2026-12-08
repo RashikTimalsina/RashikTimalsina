@@ -59,7 +59,9 @@ public class RashikTimalsina {
 I'm open to **internships** and **junior developer** roles in Java backend or full stack development. Have a project idea or just want to talk tech? Reach out anytime.
 
 <p align="center">
-  <a href="https://rashiktimalsina.com.np/">🌐 Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/rashik-timalsina-2757482a5/">💼 LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:rashiktimalsina505@gmail.com">📧 Email</a>
+  <a href="https://rashiktimalsina.com.np/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=flat-square&labelColor=ffffff&logo=googlechrome&logoColor=1f6feb" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rashik-timalsina-2757482a5/"><img src="https://img.shields.io/badge/LinkedIn-1f6feb?style=flat-square&labelColor=ffffff" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:rashiktimalsina505@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=flat-square&labelColor=ffffff&logo=gmail&logoColor=1f6feb" alt="Email" /></a>
 </p>
