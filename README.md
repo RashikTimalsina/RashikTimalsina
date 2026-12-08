@@ -4,9 +4,9 @@
   <b>Full Stack Java Developer</b> &nbsp;·&nbsp; 📍 Kathmandu, Nepal
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <code>Java</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>React</code> &nbsp; <code>TypeScript</code>
-</p>
+</p> -->
 
 
 <p align="center">
